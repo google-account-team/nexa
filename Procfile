@@ -1,0 +1,1 @@
+worker: python nexa_ultra.py
